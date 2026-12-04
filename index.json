@@ -4,6 +4,26 @@
   "url": "https://cielo-h.github.io/vpmRepo/index.json",
   "author": "cielo-h",
   "packages": {
+    "vpm.cielo-h.shapekeykoteikun": {
+      "versions": {
+        "1.0.0": {
+          "name": "vpm.cielo-h.shapekeykoteikun",
+          "displayName": "ShapeKeyKoteiKun",
+          "version": "1.0.0",
+          "unity": "2019.4",
+          "description": "選んだBlendShapeを現在の値で固定するメニューを作成するツール",
+          "url": "https://raw.githubusercontent.com/cielo-h/vpmRepo/master/shapekeykoteikun/vpm.cielo-h.shapekeykoteikun-1.0.0.zip",
+          "vpmDependencies": {
+            "com.vrchat.avatars": ">=3.5.0",
+            "net.narazaka.vrchat.avatar-menu-creater-for-ma": ">=1.0.0"
+          },
+          "author": {
+            "name": "cielo-h",
+            "url": "https://github.com/cielo-h"
+          }
+        }
+      }
+    },
     "vpm.cielo-h.colormenugenerator": {
       "versions": {
         "1.0.4": {
